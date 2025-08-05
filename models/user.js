@@ -3,7 +3,7 @@ const mongoose = require('mongoose');
 
 const userSchema = new mongoose.Schema({
     name: String,
-    // email: { type: String, unique: true, index: true }, // Indexed
+    email: { type: String, unique: true, index: true }, // Indexed
     age: Number,
     city: String,
     phoneNumber: String // Indexing
